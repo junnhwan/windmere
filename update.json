@@ -1,0 +1,9 @@
+{
+  "appId": "cn.windmere.valley",
+  "versionName": "0.2.0",
+  "versionCode": 2,
+  "url": "https://github.com/junnhwan/windmere/releases/download/v0.2.0/Windmere-0.2.0.apk",
+  "size": 244824,
+  "sha256": "09ecd5dafeeeab9a75af0941ded17e937f6ceb333623780f8996b9524d7800de",
+  "notes": "音乐和音效可分别调节音量，新增减少动态效果和玩法指南。\n存档可以导出到文件，导入前能预览庄园，也能撤回上一次导入。\n安卓联网进入游戏时仅在有新版时提醒，支持自动换线下载和安装包校验。"
+}
