@@ -1,9 +1,9 @@
 {
   "appId": "cn.windmere.valley",
-  "versionName": "0.3.0",
-  "versionCode": 3,
-  "url": "https://github.com/junnhwan/windmere/releases/download/v0.3.0/Windmere-0.3.0.apk",
-  "size": 505884,
-  "sha256": "74165d5916a861db5041a557ffcf1aac479b67c8e34e82f99d6faafd2bd7284c",
-  "notes": "农场和牧场各有独立近景，一键穿过光门。点旅行前往山谷庄园、溪桥镇或潮汐湾。\n选工具划过多块田，育种、施肥、串门。点红顶屋布置农舍，邀请邻居来访。\n给伙伴喂草、梳毛、起名，领养兔子和羊驼，经营牧场工坊。\n修复溪桥镇，开花房、茶馆、船屋和剧社。去海湾赶海、航运、修灯塔，驾驶小艇探索五座岛。\n沿用原存档、动物和生产进度。设置可调镜头远近，旅行地图可追踪修建材料。"
+  "versionName": "0.4.0",
+  "versionCode": 4,
+  "url": "https://github.com/junnhwan/windmere/releases/download/v0.4.0/Windmere-0.4.0.apk",
+  "size": 10109040,
+  "sha256": "85c4f36c50ae599e6df8e3080c59c9e68bc9aaa68b4bdbacdf15fe6af7c80857",
+  "notes": "新增横屏老友农场。种下白萝卜，划过田垄收菜，清理枯梗，再去仓库卖个好价钱。\n十位本机老友各有院子和作息。串门摘菜、放虫、帮忙、等回信，大黄也能帮你看家。离线照常生长。\n十二种作物、四套庭院装扮和原创昼夜配乐。点牧场可回原来的竖屏山谷，在山谷设置里可回老友农场。\n保留旧庄园、牧场与生产进度。山谷加入 60 帧、跟随屏幕和 30 帧选项。"
 }
