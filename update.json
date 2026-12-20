@@ -1,9 +1,9 @@
 {
   "appId": "cn.windmere.valley",
-  "versionName": "0.2.0",
-  "versionCode": 2,
-  "url": "https://github.com/junnhwan/windmere/releases/download/v0.2.0/Windmere-0.2.0.apk",
-  "size": 244824,
-  "sha256": "09ecd5dafeeeab9a75af0941ded17e937f6ceb333623780f8996b9524d7800de",
-  "notes": "音乐和音效可分别调节音量，新增减少动态效果和玩法指南。\n存档可以导出到文件，导入前能预览庄园，也能撤回上一次导入。\n安卓联网进入游戏时仅在有新版时提醒，支持自动换线下载和安装包校验。"
+  "versionName": "0.3.0",
+  "versionCode": 3,
+  "url": "https://github.com/junnhwan/windmere/releases/download/v0.3.0/Windmere-0.3.0.apk",
+  "size": 505884,
+  "sha256": "74165d5916a861db5041a557ffcf1aac479b67c8e34e82f99d6faafd2bd7284c",
+  "notes": "农场和牧场各有独立近景，一键穿过光门。点旅行前往山谷庄园、溪桥镇或潮汐湾。\n选工具划过多块田，育种、施肥、串门。点红顶屋布置农舍，邀请邻居来访。\n给伙伴喂草、梳毛、起名，领养兔子和羊驼，经营牧场工坊。\n修复溪桥镇，开花房、茶馆、船屋和剧社。去海湾赶海、航运、修灯塔，驾驶小艇探索五座岛。\n沿用原存档、动物和生产进度。设置可调镜头远近，旅行地图可追踪修建材料。"
 }
